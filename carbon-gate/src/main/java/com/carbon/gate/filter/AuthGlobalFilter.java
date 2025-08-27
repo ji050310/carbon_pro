@@ -84,6 +84,7 @@ public class AuthGlobalFilter implements GlobalFilter, Ordered {
             
             // 从MyZuulFilter转移的路径
             "/authCenter/auth/",  // 这会包含所有auth下的接口，包括forgotPassword
+
             "/assets/carbonInformation/getRandomList",
             "/assets/carbonInformation/add",
             "/system/feishu",
@@ -96,6 +97,7 @@ public class AuthGlobalFilter implements GlobalFilter, Ordered {
             "/assets/change/",
             "/cmall/",
             "/bmall/",
+            "/system/carbonArticle/getPageList",
             
             // Swagger文档路径
             "/system/v2/api-docs",
@@ -137,7 +139,7 @@ public class AuthGlobalFilter implements GlobalFilter, Ordered {
     
     @Override
     public int getOrder() {
-        // 设置过滤器顺序，数值越小优先级越高
-        return -100;
+        // 将鉴权放到限流之后执行
+        return Ordered.LOWEST_PRECEDENCE;
     }
 }

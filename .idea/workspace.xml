@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6f8d0eca-aac3-4b36-892a-9df5dd2a2c3d" name="Default Changelist" comment="0820jyz_01" />
+    <list default="true" id="6f8d0eca-aac3-4b36-892a-9df5dd2a2c3d" name="Default Changelist" comment="0820jyz_01">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/carbon-gate/src/main/java/com/carbon/gate/config/SentinelGatewayConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-gate/src/main/java/com/carbon/gate/config/SentinelGatewayConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/carbon-gate/src/main/java/com/carbon/gate/filter/AuthGlobalFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-gate/src/main/java/com/carbon/gate/filter/AuthGlobalFilter.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -134,7 +138,7 @@
     </findStrings>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="IdeDocumentHistory">
     <option name="CHANGED_PATHS">
@@ -664,10 +668,11 @@
     "Spring Boot.MqApplication.executor": "Run",
     "Spring Boot.SystemApplication.executor": "Run",
     "Spring Boot.TradeApplication.executor": "Run",
+    "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "E:/carbon",
+    "last_opened_file_path": "E:/carbon-main/carbon-main/carbon",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -790,8 +795,8 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Spring Boot.AuthApplication" />
         <item itemvalue="Spring Boot.GateApplication" />
+        <item itemvalue="Spring Boot.AuthApplication" />
         <item itemvalue="Application.test" />
       </list>
     </recent_temporary>
@@ -855,6 +860,7 @@
       <workItem from="1756256343120" duration="171000" />
       <workItem from="1756256588470" duration="593000" />
       <workItem from="1756257242827" duration="413000" />
+      <workItem from="1756297675777" duration="3093000" />
     </task>
     <task id="LOCAL-00001" summary="081501">
       <option name="closed" value="true" />

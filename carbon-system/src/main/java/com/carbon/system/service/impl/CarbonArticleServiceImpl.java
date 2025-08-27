@@ -30,6 +30,8 @@ import com.carbon.system.vo.CarbonArticleAddVo;
 import com.carbon.system.vo.CarbonArticleQueryVo;
 import com.carbon.common.service.BaseServiceImpl;
 import com.carbon.common.api.Paging;
+import com.alibaba.csp.sentinel.annotation.SentinelResource;
+import com.alibaba.csp.sentinel.slots.block.BlockException;
 import lombok.extern.slf4j.Slf4j;
 import lombok.val;
 import okhttp3.*;
@@ -91,6 +93,7 @@ public class CarbonArticleServiceImpl extends BaseServiceImpl<CarbonArticleMappe
     }
 
     @Override
+    @SentinelResource(value = "carbonArticlePageList", blockHandler = "getCarbonArticlePageListBlockHandler")
     public Paging<CarbonArticleQueryVo> getCarbonArticlePageList(CarbonArticleQueryParam param) {
         IPage<CarbonArticleQueryVo> iPage = carbonArticleMapper.getCarbonArticlePageList(getPage(param),param);
         iPage.getRecords().stream().forEach(e->{
@@ -99,6 +102,17 @@ public class CarbonArticleServiceImpl extends BaseServiceImpl<CarbonArticleMappe
             e.setCommentNumber( commentMapper.selectCount(commentLambdaQueryWrapper));
         });
         return new Paging<>(iPage);
+    }
+
+    /**
+     * Sentinel block handler for getCarbonArticlePageList.
+     * Signature must match original method parameters plus BlockException.
+     */
+    public Paging<CarbonArticleQueryVo> getCarbonArticlePageListBlockHandler(CarbonArticleQueryParam param, BlockException ex) {
+        log.warn("getCarbonArticlePageList blocked by Sentinel: {}", ex.toString());
+        // 返回空分页结果，避免抛出异常影响调用链
+        Page<CarbonArticleQueryVo> empty = new Page<>();
+        return new Paging<>(empty);
     }
 
     @Override
