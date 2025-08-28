@@ -64,7 +64,7 @@ public class CarbonTradeContractController extends BaseController {
      */
     @PostMapping("/getPageList")
     @ApiOperation(value = "履约分页列表",notes = "碳交易履约分页列表")
-    @SentinelResource(value = "getCarbonTradeContractPageList", blockHandlerClass = TradeSentinelHandler.class, blockHandler = "handleGetCarbonTradeContractPageList", fallbackClass = com.carbon.domain.sentinel.CommonSentinelHandler.class, fallback = "fallback")
+    @SentinelResource(value = "getCarbonTradeContractPageList", blockHandlerClass = TradeSentinelHandler.class, blockHandler = "handleGetCarbonTradeContractPageList", fallbackClass = CommonSentinelHandler.class, fallback = "fallback")
     public ApiResult<Paging<CarbonTradeContractQueryVo>> getCarbonTradeContractPageList(@Valid @RequestBody(required = false) CarbonTradeContractQueryParam carbonTradeContractQueryParam) {
         Paging<CarbonTradeContractQueryVo> paging = carbonTradeContractService.getCarbonTradeContractPageList(carbonTradeContractQueryParam);
         return ApiResult.ok(paging);

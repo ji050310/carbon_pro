@@ -5,17 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6f8d0eca-aac3-4b36-892a-9df5dd2a2c3d" name="Default Changelist" comment="0820jyz_01">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/carbon-assets/src/main/java/com/carbon/assets/controller/CarbonMethodologyController.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-assets/src/main/java/com/carbon/assets/controller/CarbonMethodologyController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/carbon-auth/src/main/java/com/carbon/auth/controller/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-auth/src/main/java/com/carbon/auth/controller/LoginController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/carbon-frame/carbon-common-model/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-frame/carbon-common-model/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/carbon-system/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-system/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/carbon-system/src/main/java/com/carbon/system/controller/SysAccountController.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-system/src/main/java/com/carbon/system/controller/SysAccountController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/carbon-system/src/main/java/com/carbon/system/controller/SysTenantController.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-system/src/main/java/com/carbon/system/controller/SysTenantController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/carbon-system/src/main/java/com/carbon/system/service/impl/CarbonArticleServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-system/src/main/java/com/carbon/system/service/impl/CarbonArticleServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/carbon-trade/src/main/java/com/carbon/trade/controller/CarbonTradeContractController.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-trade/src/main/java/com/carbon/trade/controller/CarbonTradeContractController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/carbon-trade/src/main/java/com/carbon/trade/controller/CarbonTradePriceController.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-trade/src/main/java/com/carbon/trade/controller/CarbonTradePriceController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/carbon-trade/src/main/java/com/carbon/trade/controller/CarbonTradeQuoteController.java" beforeDir="false" afterPath="$PROJECT_DIR$/carbon-trade/src/main/java/com/carbon/trade/controller/CarbonTradeQuoteController.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -870,6 +860,7 @@
       <workItem from="1756308038283" duration="79000" />
       <workItem from="1756342438878" duration="2868000" />
       <workItem from="1756362361655" duration="67000" />
+      <workItem from="1756362653935" duration="956000" />
     </task>
     <task id="LOCAL-00001" summary="081501">
       <option name="closed" value="true" />
